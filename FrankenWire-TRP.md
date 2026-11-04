@@ -1,6 +1,5 @@
 # The FrankenWIRE / TeleWire TRP Guide
 ### Tag Recall Prompting (TRP) & The Mathematical Token Floor for LLMs
-#### By u/dptgreg
 
 ---
 
